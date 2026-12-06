@@ -171,3 +171,4 @@ while True:
   g=P("/move",{"game":g["game"],"move":t})
  print("game",g["game"],g["level"],g["outcome"],g["reason"],file=sys.stderr)
 print("done",g.get("wins"),g.get("draws"),g.get("losses"),g.get("stop"),file=sys.stderr)
+#end
