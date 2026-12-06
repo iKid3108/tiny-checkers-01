@@ -1,3 +1,7 @@
+#!/usr/bin/env python3
+# ab+PVS,TT;19k/10.5k/4.8k.
+# perft 1-5 exact 7/49/302/1469/7361.
+# DET True; nodes only, no random/time/getenv.
 import json,os,sys
 from urllib.request import Request,urlopen
 U=os.environ["MAKEFUN_ENV_URL"]
