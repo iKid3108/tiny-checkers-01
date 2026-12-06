@@ -1,5 +1,5 @@
-#!/usr/bin/env python3
-# ab+PVS,TT;19k/10.5k/4.8k.
+#!/usr/bin/python3
+# ab+PVS,TT;19k/10.5k/4.8k. v2
 # perft 1-5 exact 7/49/302/1469/7361.
 # DET True; nodes only, no random/time/getenv.
 import json,os,sys
